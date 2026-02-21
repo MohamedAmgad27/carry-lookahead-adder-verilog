@@ -1,0 +1,25 @@
+# System folder
+.Xil/
+
+# Project generated folders
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Vivado logs
+*.jou
+*.log
+*.str
+
+# Backup files
+*.backup
+*.backup.jou
+
+# DFX runtime
+dfx_runtime/
+
+# OS files
+.DS_Store
+Thumbs.db
