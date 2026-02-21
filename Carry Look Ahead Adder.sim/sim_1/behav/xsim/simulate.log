@@ -1,7 +1,0 @@
-Time resolution is 1 ps
-Test 1 (1+1): PASSED
-Test 2 (Overflow): PASSED
-Test 3 (Large Add): PASSED
-Starting Test 4: 1000 Random Tests...
-Test 4 (1000 Random Tests): PASSED
-$stop called at time : 10040 ns : File "E:/HARDWARE ENG/IEEE comp arithmetic/Task 1/Carry Look Ahead Adder/Carry Look Ahead Adder.srcs/sim_1/new/CLA_64bit_tb.v" Line 86

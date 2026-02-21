@@ -1,7 +1,0 @@
-Running: xsim.dir/CLA_Nbit_Modified_behav/xsimk.exe -simmode gui -wdb CLA_Nbit_Modified_behav.wdb -simrunnum 0 -socket 64639
-Design successfully loaded
-Design Loading Memory Usage: 11484 KB (Peak: 11484 KB)
-Design Loading CPU Usage: 62 ms
-Simulation completed
-Simulation Memory Usage: 12664 KB (Peak: 12664 KB)
-Simulation CPU Usage: 140 ms

@@ -1,0 +1,20 @@
+# --- Vivado Project Junk ---
+Carry Look Ahead Adder.cache/
+Carry Look Ahead Adder.hw/
+Carry Look Ahead Adder.ip_user_files/
+Carry Look Ahead Adder.runs/
+Carry Look Ahead Adder.sim/
+
+# --- Vivado Log & Journal Files ---
+*.log
+*.jou
+*.str
+vivado_*.backup.*
+dfx_runtime.txt
+
+# --- Xilinx Tool Folders ---
+.Xil/
+
+# --- Compiled Bitstreams (Optional) ---
+# Un-comment the line below if you don't want to upload the .bit file
+ *.bit

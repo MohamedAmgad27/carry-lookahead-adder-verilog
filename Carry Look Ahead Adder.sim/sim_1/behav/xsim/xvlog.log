@@ -1,6 +1,0 @@
-INFO: [VRFC 10-2263] Analyzing Verilog file "E:/HARDWARE ENG/IEEE comp arithmetic/Task 1/Carry Look Ahead Adder/Carry Look Ahead Adder.srcs/sources_1/new/4-bit CLA.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module CLA_4bit
-INFO: [VRFC 10-2263] Analyzing Verilog file "E:/HARDWARE ENG/IEEE comp arithmetic/Task 1/Carry Look Ahead Adder/Carry Look Ahead Adder.srcs/sources_1/new/CLA_64bit.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module CLA_64bit
-INFO: [VRFC 10-2263] Analyzing Verilog file "E:/HARDWARE ENG/IEEE comp arithmetic/Task 1/Carry Look Ahead Adder/Carry Look Ahead Adder.srcs/sim_1/new/CLA_64bit_tb.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module CLA_64bit_tb
